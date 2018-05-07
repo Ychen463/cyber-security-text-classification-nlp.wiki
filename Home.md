@@ -6,8 +6,7 @@ We want to build a tool to analyze the text of Cybersecurity strategies of more 
 ## Supervised Learning
 
 ### (1) Data Collection
-
-           Based on the suggested labels given by the headers in the cyber wellness profiles, we search category keywords in google and use Selenium to crawl the content of top 20 search results, and use this data as training data. Our training goal is to optimize the accuracy of classifying a sentence.
+Based on the suggested labels given by the headers in the cyber wellness profiles, we search category keywords in google and use Selenium to crawl the content of top 20 search results, and use this data as training data. Our training goal is to optimize the accuracy of classifying a sentence.
 
 ### (2) Data Processing
 
