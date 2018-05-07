@@ -44,13 +44,14 @@ We decide to use six categories under unsupervised result. And use LDA model to 
 ![](https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/Result%20of%20Clustering.jpg?raw=true)
 # Result
 ## Data 
+(Click the link to view details.)
+https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/Labeled%20Result%20Data.png?raw=true
 ![](https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/Labeled%20Result%20Data.png?raw=true)
 
 ## Sentence search engine
 This tool enables users to interact with the data and the classification result we got. Once the user choose a country, the information of categorized sentences will show up as follows, which can give user an overall understanding of the Cyber Security policies of this country. Users can choose different categories and subcategories which they are interested in.
 (1) Choose Country
-https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/User%20Interaction%20choose%20country.png?raw=true
-(2) User Interaction: Category/Subcategory
+![]((1) Choose Country https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/User%20Interaction%20choose%20country.png?raw=true)(2) User Interaction: Category/Subcategory
 ![](https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/User%20Interaction%20with%20selected%20Category.jpg?raw=true)
 ![](https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/User%20Interaction%20with%20selected%20Sub-Category.jpg?raw=true)
 (3) Sentences
