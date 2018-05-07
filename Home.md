@@ -7,6 +7,8 @@ We want to build a tool to analyze the text of Cybersecurity strategies of more 
 
 ### (1) Data Collection
 Based on the suggested labels given by the headers in the cyber wellness profiles, we search category keywords in google and use Selenium to crawl the content of top 20 search results, and use this data as training data. Our training goal is to optimize the accuracy of classifying a sentence.
+Data Source of official Cyber Security Strategy Documents: 
+https://www.itu.int/en/ITU-D/Cybersecurity/Pages/National-Strategies-repository.aspx
 
 ### (2) Data Processing
 
