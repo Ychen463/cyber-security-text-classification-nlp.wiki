@@ -1,4 +1,3 @@
-Welcome to the Cyber wiki!
 
 # Objective
 We want to build a tool to analyze the text of Cybersecurity strategies of more than 75 countries to find their commonalities, differences, and key characteristics.
