@@ -53,7 +53,6 @@ This tool enables users to interact with the data and the classification result 
 
 (1) Choose Country
 ![](https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/User%20Interaction%20choose%20country.png?raw=true)
-(Click to view details: https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/User%20Interaction%20choose%20country.png?raw=true )
 
 (2) User Interaction:category Category/Sub
 ![](https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/User%20Interaction%20with%20selected%20Category.jpg?raw=true)
