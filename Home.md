@@ -25,11 +25,12 @@ First we apply a common way to deal with the raw data. Tokenize whole text to wo
 ### (2) PCA dimension reduction
 
 Due to high dimension of our matrix, we decide to use principal component analysis to do dimension reduction. PCA can keep the most of the characteristic of the data to present the whole data. In this matrix, we find 200 dimension can explain about 70% of the data. Therefore, we only keep 200 columns to show our whole data.
+![](https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/PCA%203D%20plot.png?raw=true)
 
 ### (3) Hierarchical clustering
 
 Hierarchical clustering is a method of clustering analysis which seeks to build a hierarchical clusters between each point. We use hierarchical clustering to see clusters.
-
+![](https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/Hierarchical%20Clustering.png?raw=true)
 
 ### (4) K-means
 
@@ -39,5 +40,17 @@ K-means is another method to do clustering under unsupervised learning. It rando
 
 After six overall categories generated, we put these text under different groups in LDA model we build to explore subcategories. We can extract important words under each groups and find the similarities to form sub themes.  
 
-# Sentence search engine
+## Unsupervised Result
+We decide to use six categories under unsupervised result. And use LDA model to generate different sub-themes.
+![](https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/Result%20of%20Clustering.jpg?raw=true)
+# Result
+## Data 
+![](https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/Labeled%20Result%20Data.png?raw=true)
+
+## Sentence search engine
 This tool enables users to interact with the data and the classification result we got. Once the user choose a country, the information of categorized sentences will show up as follows, which can give user an overall understanding of the Cyber Security policies of this country. Users can choose different categories and subcategories which they are interested in.
+![](https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/User%20Interaction%20with%20selected%20Category.png?raw=true)
+![](https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/User%20Interaction%20with%20selected%20Sub-Category.png?raw=true)
+![](https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/Sentences%20of%20selected%20Category.png?raw=true)
+![](https://github.com/Ychen463/Cyber/blob/master/Result%20Pic/Sentences%20of%20seleted%20Sub-category.png?raw=true)
+
